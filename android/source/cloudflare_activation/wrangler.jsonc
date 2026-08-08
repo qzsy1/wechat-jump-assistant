@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wechat-jump-activation",
+  "main": "src/index.js",
+  "compatibility_date": "2026-07-21",
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "wechat-jump-activation",
+      "database_id": "af465411-1c69-4498-baa7-fd5acd0c0c3b"
+    }
+  ],
+  "vars": {
+    "PRODUCT_ID": "wechat-jump-mobile",
+    "MIN_APP_VERSION_CODE": "13"
+  }
+}

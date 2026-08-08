@@ -1,0 +1,11 @@
+packages:
+  - .
+
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
+
+overrides:
+  "@cloudflare/workerd-windows-64": "file:.downloads/workerd.tgz"
+  "@img/sharp-win32-x64": "file:.downloads/sharp.tgz"

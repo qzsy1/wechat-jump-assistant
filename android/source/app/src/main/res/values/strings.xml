@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">在本机截取跳一跳画面并显示控制浮窗；按压由应用内置无线 ADB 执行真实 shell input swipe。不会上传截图。</string>
+    <string name="default_intercept" translatable="false">0</string>
+    <string name="default_delay_ms" translatable="false">2000</string>
+    <string name="adb_processing">内置无线 ADB：正在处理，请保持无线调试页面开启…</string>
+</resources>
