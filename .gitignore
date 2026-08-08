@@ -1,25 +1,26 @@
 # Windows Python build output and local activation state
-windows/source/.venv/
-windows/source/build/
-windows/source/dist/
-windows/source/__pycache__/
-windows/source/**/*.py[cod]
-windows/source/activation_key.json
-windows/source/codes_output.json
-windows/source/jump_debug/
+windows/**/.venv/
+windows/**/build/
+windows/**/dist/
+windows/**/__pycache__/
+windows/**/*.py[cod]
+windows/**/activation_key.json
+windows/**/codes_output.json
+windows/**/jump_debug/
+windows/**/*.spec
 
 # Android/Gradle local state and build output
-android/source/.gradle/
-android/source/**/build/
-android/source/local.properties
-android/source/.idea/
-android/source/**/*.iml
+android/**/.gradle/
+android/**/build/
+android/**/local.properties
+android/**/.idea/
+android/**/*.iml
 
 # Cloudflare deployment credentials and issued activation codes
-android/source/cloudflare_activation/private/
-android/source/cloudflare_activation/node_modules/
-android/source/cloudflare_activation/.downloads/
-android/source/cloudflare_activation/.qa_render/
+android/**/cloudflare_activation/private/
+android/**/cloudflare_activation/node_modules/
+android/**/cloudflare_activation/.downloads/
+android/**/cloudflare_activation/.qa_render/
 **/activation_codes.txt
 **/activation_codes.sql
 **/code_pepper.txt
